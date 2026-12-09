@@ -12,7 +12,7 @@ terraform {
 variable "aws_region" {
 	description = "AWS region used by the provider."
 	type        = string
-	default     = "us-east-1"
+	default     = "eu-north-1"
 }
 
 provider "aws" {
